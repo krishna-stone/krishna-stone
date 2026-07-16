@@ -16,6 +16,7 @@ Here are some ideas to get you started:
 -->
 # 💫 About Me:
 Hi<br>Student<br>Learning
+<img align="right" alt="coding" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
 
 
 ## 🌐 Socials:
