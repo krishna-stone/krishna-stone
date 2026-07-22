@@ -18,8 +18,9 @@ Here are some ideas to get you started:
 <img align="right" alt="coding" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
 <br> 
 
-***Hi,***
-***I am Stone, Currently Learning***
+***Hi,*** <br>
+***I am Stone, <br> 
+Currently Learning***
 - ***C++***
 - ***C***
 - ***Python***
