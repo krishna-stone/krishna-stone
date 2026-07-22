@@ -15,8 +15,23 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 # 💫 About Me:
-Hi<br>Student<br>Learning
 <img align="right" alt="coding" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
+<br> 
+
+***Hi,***
+***I am Stone, Currently Learning***
+- ***C++***
+- ***C***
+- ***Python***
+- ***AI/ML Basics***
+- ***Java Basics***
+
+<br>
+
+## 🧑‍💻**Intrested In :**
+- ***Tech***
+- ***Anime***
+- ***Linux***
 
 
 ## 🌐 Socials:
